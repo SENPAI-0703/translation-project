@@ -21,6 +21,7 @@ wheels/
 venv/
 env/
 ENV/
+Kotliar/
 .vscode/
 .idea/
 *.log
